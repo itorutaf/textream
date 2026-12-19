@@ -9,7 +9,7 @@ How to record with OBS so the prompter overlay is not in the video.
 | Item | Value |
 |---|---|
 | macOS | 27.3 |
-| OBS | 32.2.1 |
+| OBS | 33.0.3 (updated from 32.2.1 on 2026-12-19; 32.2.1 crashes at launch on macOS 27.2 and later) |
 | FL Studio | FL Studio 2024 (`com.image-line.flstudio`) |
 | obs-websocket | Off. Port 4455, authentication on. |
 | Recording format | MKV in every OBS profile |
@@ -66,4 +66,4 @@ If the test agrees, the rule is: record from a scene that uses application or wi
 ## 5. Needed later, not now
 
 - **F-041 (Phase 6)** needs obs-websocket switched on: OBS, Tools, WebSocket Server Settings, Enable WebSocket server. Keep authentication on. The password goes into the app's settings and is stored in the Keychain.
-- **F-042 (P1)** uses `CreateRecordChapter`, which needs OBS 30.2 or later (32.2.1 is fine) and the Hybrid MP4 recording format. Every profile records MKV today, so the profile used with the prompter would have to change to Hybrid MP4.
+- **F-042 (P1)** uses `CreateRecordChapter`, which needs OBS 30.2 or later (33.0.3 is fine) and the Hybrid MP4 recording format. Every profile records MKV today, so the profile used with the prompter would have to change to Hybrid MP4.
